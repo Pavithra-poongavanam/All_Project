@@ -1,0 +1,15 @@
+<suite name="API Test Suite">
+    <listeners>
+        <listener class-name="utils.ExtentTestListener"/>
+    </listeners>
+    <test name="GoRest Test">
+        <classes>
+            <class name="practise.CreateUser"/>
+            <class name="practise.GetUser"/>
+            <class name="practise.UpdateUser"/>
+            <class name="practise.DeleteUser"/>
+
+
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,7 @@
+<suite name="SkyPro SMS Automation Suite">
+    <test name="Signup Test">
+        <classes>
+            <class name="tests.SignupTest" />
+        </classes>
+    </test>
+</suite>

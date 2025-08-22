@@ -1,0 +1,11 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "required": ["bucket_id", "storage_size", "storage_unit", "access_policy"],
+  "properties": {
+    "bucket_id": { "type": "string" },
+    "storage_size": { "type": "integer" },
+    "storage_unit": { "type": "string" },
+    "access_policy": { "type": "string" }
+  }
+}

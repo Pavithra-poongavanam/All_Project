@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-05-02T15:35:42 IST" name="Default suite" finished-at="2025-05-02T15:35:49 IST" duration-ms="7678">
+    <groups>
+    </groups>
+    <test started-at="2025-05-02T15:35:42 IST" name="Default test" finished-at="2025-05-02T15:35:49 IST" duration-ms="7678">
+      <class name="Pioneer.createChannelTestCaseTestng">
+        <test-method is-config="true" signature="setup()[pri:0, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:42 IST" name="setup" finished-at="2025-05-02T15:35:43 IST" duration-ms="1051" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="testValidChannelCreation()[pri:1, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:43 IST" name="testValidChannelCreation" finished-at="2025-05-02T15:35:48 IST" duration-ms="5418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testValidChannelCreation -->
+        <test-method signature="testDuplicateChannelNameAllowed()[pri:2, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:48 IST" name="testDuplicateChannelNameAllowed" finished-at="2025-05-02T15:35:49 IST" duration-ms="286" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDuplicateChannelNameAllowed -->
+        <test-method signature="testDuplicateChannelIdFails()[pri:3, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:49 IST" name="testDuplicateChannelIdFails" finished-at="2025-05-02T15:35:49 IST" duration-ms="274" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDuplicateChannelIdFails -->
+        <test-method signature="testEmptyChannelNameFails()[pri:4, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:49 IST" name="testEmptyChannelNameFails" finished-at="2025-05-02T15:35:49 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyChannelNameFails -->
+        <test-method signature="testEmptyChannelIdFails()[pri:5, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:49 IST" name="testEmptyChannelIdFails" finished-at="2025-05-02T15:35:49 IST" duration-ms="98" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testEmptyChannelIdFails -->
+        <test-method signature="testWithStatusOne()[pri:6, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:49 IST" name="testWithStatusOne" finished-at="2025-05-02T15:35:49 IST" duration-ms="116" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithStatusOne -->
+        <test-method signature="testWithChannelTypeZero()[pri:7, instance:Pioneer.createChannelTestCaseTestng@5b12b668]" started-at="2025-05-02T15:35:49 IST" name="testWithChannelTypeZero" finished-at="2025-05-02T15:35:49 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testWithChannelTypeZero -->
+      </class> <!-- Pioneer.createChannelTestCaseTestng -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

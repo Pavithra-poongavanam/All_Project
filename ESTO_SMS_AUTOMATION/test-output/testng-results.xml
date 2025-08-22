@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-12T14:32:28 IST" name="Default suite" finished-at="2025-08-12T14:33:17 IST" duration-ms="49196">
+    <groups>
+    </groups>
+    <test started-at="2025-08-12T14:32:28 IST" name="Default test" finished-at="2025-08-12T14:33:17 IST" duration-ms="49196">
+      <class name="com.esto.sms.tests.LoginTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:28 IST" name="setup" finished-at="2025-08-12T14:32:35 IST" duration-ms="6691" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="validLoginTest()[pri:1, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:35 IST" name="validLoginTest" finished-at="2025-08-12T14:32:42 IST" duration-ms="7728" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:42 IST" name="tearDown" finished-at="2025-08-12T14:32:43 IST" duration-ms="394" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:43 IST" name="setup" finished-at="2025-08-12T14:32:45 IST" duration-ms="2528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="invalidLoginTest()[pri:2, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:45 IST" name="invalidLoginTest" finished-at="2025-08-12T14:32:53 IST" duration-ms="7390" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:53 IST" name="tearDown" finished-at="2025-08-12T14:32:53 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:53 IST" name="setup" finished-at="2025-08-12T14:32:55 IST" duration-ms="2410" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="emptyFieldsLoginTest()[pri:3, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:32:55 IST" name="emptyFieldsLoginTest" finished-at="2025-08-12T14:33:17 IST" duration-ms="21252" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyFieldsLoginTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.esto.sms.tests.LoginTest@2f4948e4]" started-at="2025-08-12T14:33:17 IST" name="tearDown" finished-at="2025-08-12T14:33:17 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.esto.sms.tests.LoginTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

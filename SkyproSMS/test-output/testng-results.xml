@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-04-16T17:16:24 IST" name="Default suite" finished-at="2025-04-16T17:17:14 IST" duration-ms="49954">
+    <groups>
+    </groups>
+    <test started-at="2025-04-16T17:16:24 IST" name="Default test" finished-at="2025-04-16T17:17:14 IST" duration-ms="49954">
+      <class name="tests.CreateSubscriberTest">
+        <test-method signature="setUp()[pri:0, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:16:24 IST" name="setUp" finished-at="2025-04-16T17:16:48 IST" duration-ms="23645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="DashBoard()[pri:1, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:16:48 IST" name="DashBoard" finished-at="2025-04-16T17:16:50 IST" duration-ms="2089" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DashBoard -->
+        <test-method signature="Manage()[pri:2, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:16:50 IST" name="Manage" finished-at="2025-04-16T17:17:00 IST" duration-ms="10603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Manage -->
+        <test-method signature="CreateSubscriber()[pri:3, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:17:00 IST" name="CreateSubscriber" finished-at="2025-04-16T17:17:07 IST" duration-ms="7246" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CreateSubscriber -->
+        <test-method signature="DropdownSelection()[pri:4, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:17:08 IST" name="DropdownSelection" finished-at="2025-04-16T17:17:10 IST" duration-ms="2543" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DropdownSelection -->
+        <test-method signature="LCOSelection()[pri:5, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:17:10 IST" name="LCOSelection" finished-at="2025-04-16T17:17:12 IST" duration-ms="1535" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LCOSelection -->
+        <test-method signature="Submit()[pri:6, instance:tests.CreateSubscriberTest@1283bb96]" started-at="2025-04-16T17:17:12 IST" name="Submit" finished-at="2025-04-16T17:17:14 IST" duration-ms="2141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Submit -->
+      </class> <!-- tests.CreateSubscriberTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
